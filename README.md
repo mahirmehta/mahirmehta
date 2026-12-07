@@ -20,9 +20,9 @@ MSc Quantitative Finance student at <b>Singapore Management University</b> and <
 
 ## Education
 
-- **Singapore Management University (SMU), Lee Kong Chian School of Business:** M.Sc. in Quantitative Finance | *Aug 2026 - Dec 2027*
-- **KJ Somaiya College of Engineering, India:** B.Tech in Computer Engineering (CGPA: 9.03/10.00) | *Aug 2020 - May 2024*
-- **KJ Somaiya College of Engineering, India:** Honors in Data Science & Analytics (First Class Honors / First Class Distinction) | *Jan 2021 - May 2024*
+- **Singapore Management University (SMU), Lee Kong Chian School of Business:** M.Sc. Quantitative Finance | *Aug 2026 - Dec 2027*
+- **KJ Somaiya College of Engineering, India:** B.Tech Computer Engineering (CGPA: 9.03/10.00) | *Aug 2020 - May 2024*
+- **KJ Somaiya College of Engineering, India:** Honors Data Science & Analytics (First Class Honors / First Class Distinction) | *Jan 2021 - May 2024*
 
 ---
 
